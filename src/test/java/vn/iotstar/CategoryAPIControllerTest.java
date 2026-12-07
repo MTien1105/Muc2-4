@@ -31,6 +31,15 @@ class CategoryAPIControllerTest {
     private ObjectMapper objectMapper;
 
     @Test
+    void swagger3EndpointsReturnOk() throws Exception {
+        mockMvc.perform(get("/v3/api-docs"))
+                .andExpect(status().isOk());
+
+        mockMvc.perform(get("/swagger-ui/index.html"))
+                .andExpect(status().isOk());
+    }
+
+    @Test
     void categoryCrudLifecycleWorks() throws Exception {
         MockMultipartFile iconFile = new MockMultipartFile(
                 "icon", "test.png", "image/png", "dummy-image-content".getBytes());
