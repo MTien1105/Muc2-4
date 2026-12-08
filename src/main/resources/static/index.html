@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quản trị - Category & Product AJAX</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+          integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>var contextPath = "";</script>
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/index.html"><i class="fas fa-store me-2"></i>Web Mục 2 &amp; 4 - AJAX CRUD</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="/index.html">Trang chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/categories.html">Quản lý Category</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/products.html">Quản lý Product</a>
+                </li>
+            </ul>
+            <a class="btn btn-outline-info btn-sm" href="/swagger-ui/index.html" target="_blank">
+                <i class="fas fa-book me-1"></i>Swagger UI
+            </a>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-body d-flex flex-column">
+                    <h4 class="card-title text-primary"><i class="fas fa-tags me-2"></i>Quản lý Category (AJAX)</h4>
+                    <p class="card-text text-muted flex-grow-1">
+                        Xem danh sách, thêm mới (kèm upload icon), cập nhật và xóa Category sử dụng RESTful API &amp; jQuery AJAX.
+                    </p>
+                    <a href="/categories.html" class="btn btn-primary">
+                        <i class="fas fa-arrow-right me-1"></i>Mở trang Category
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-body d-flex flex-column">
+                    <h4 class="card-title text-success"><i class="fas fa-box-open me-2"></i>Quản lý Product (AJAX)</h4>
+                    <p class="card-text text-muted flex-grow-1">
+                        Xem danh sách, thêm mới (kèm ảnh sản phẩm &amp; chọn Category), cập nhật và xóa Product sử dụng RESTful API &amp; jQuery AJAX.
+                    </p>
+                    <a href="/products.html" class="btn btn-success">
+                        <i class="fas fa-arrow-right me-1"></i>Mở trang Product
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+</html>
